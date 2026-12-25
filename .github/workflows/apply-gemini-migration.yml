@@ -2,6 +2,11 @@ name: Apply Gemini migration
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "apply-gemini-migration.sh"
+      - ".github/workflows/apply-gemini-migration.yml"
 
 permissions:
   contents: write
